@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-success">
+    <div class="container">
+        <span class="navbar-brand">🏔 Trekking Management System</span>
+
+        <div>
+            <a href="/treks" class="btn btn-warning me-2">View Treks</a>
+            <a href="/logout" class="btn btn-danger">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">
+        My Bookings
+    </h2>
+
+    {% if bookings %}
+
+    <div class="row">
+
+        {% for booking in bookings %}
+
+        <div class="col-md-6 mb-4">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h3 class="text-success">
+                        {{ booking.trek.name }}
+                    </h3>
+
+                    <hr>
+
+                    <p>
+                        <strong>📍 Location:</strong>
+                        {{ booking.trek.location }}
+                    </p>
+
+                    <p>
+                        <strong>🕒 Duration:</strong>
+                        {{ booking.trek.duration }}
+                    </p>
+
+                    <p>
+                        <strong>💰 Price:</strong>
+                        ₹{{ booking.trek.price }}
+                    </p>
+
+                    <p>
+                        <strong>📅 Booking Date:</strong>
+                        {{ booking.booking_date }}
+                    </p>
+
+                    <p>
+                        <strong>📌 Status:</strong>
+
+                        {% if booking.status == "Approved" %}
+                            <span class="badge bg-success">Approved</span>
+
+                        {% elif booking.status == "Cancelled" %}
+                            <span class="badge bg-danger">Cancelled</span>
+
+                        {% else %}
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        {% endif %}
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <div class="alert alert-info text-center">
+        <h4>No Bookings Yet</h4>
+        <p>Book your first trek to see it here.</p>
+
+        <a href="/treks" class="btn btn-success">
+            Explore Treks
+        </a>
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+
+</html>
