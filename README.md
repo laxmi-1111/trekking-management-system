@@ -61,21 +61,6 @@ The application stores the data in an **SQLite database**, which is created prog
 * Responsive interface using Bootstrap
 * Logout functionality
 
-## 📸 Screenshots
-
-Add screenshots here.
-
-Suggested screenshots:
-
-* Home Page
-* Register Page
-* Login Page
-* Available Treks Page
-* Book Trek Page
-* My Bookings Page
-* Admin Dashboard
-* Add Trek Page
-* View All Bookings Page
 
 ## ⚙️ Installation
 
