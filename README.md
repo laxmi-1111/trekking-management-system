@@ -6,7 +6,7 @@ A system for managing trekking routes, bookings, trekkers, and guides.
 
 This repository is tracked by a GitHub Project board. Replace the placeholder below with your project URL (open the Project on GitHub and copy the page URL).
 
-- Project board: https://github.com/YOUR-USERNAME/trekking-management-system/projects/REPLACE_WITH_PROJECT_ID
+- Project board: https://github.com/users/laxmi-1111/projects/2/views/1
 
 To link the actual board here, edit this file and paste the full Project URL.
 
